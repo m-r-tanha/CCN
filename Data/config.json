@@ -1,0 +1,170 @@
+{
+  "simulation": {
+    "num_auvs": {
+      "full": 10,
+      "3auv": 3,
+      "1auv": 1
+    },
+    "selected_auvs": {
+      "1auv": 7,
+      "description": "For 1auv mode, specify which AUV number to use (1-10). For example, 3 means auv3. Default is 2 (auv2)."
+    },
+    "time_steps": {
+      "auto_detect": true,
+      "manual_override": null,
+      "description": "If auto_detect is true, time steps are automatically detected from Position_Enhanced.json. If false, use manual_override value."
+    }
+  },
+  "network": {
+    "rov_range_km": 0.03,
+    "auv_range_km": 0.02,
+    "usv_range_km": 0.05,
+    "description": "Network range parameters in kilometers"
+  },
+  "underwater_acoustic": {
+    "tx_power_dbm": 180.0,
+    "frequency_hz": 20000,
+    "bandwidth_hz": 2000,
+    "noise_floor_dbm": -90.0,
+    "temperature_celsius": 10,
+    "salinity_psu": 35,
+    "depth_meters": 100,
+    "description": "Underwater acoustic communication parameters"
+  },
+  "propagation": {
+    "model": "urick",
+    "description": "Propagation model for underwater acoustic communication"
+  },
+  "handover_methods": {
+    "linucb": {
+      "alpha": 1.0,
+      "context_dim": 10,
+      "hysteresis_margin": 0.3,
+      "handover_cooldown": 0,
+      "exploration_boost_threshold": 10,
+      "description": "LinUCB contextual bandit parameters"
+    },
+    "linucb_bsc_side": {
+      "alpha": 1.0,
+      "context_dim": 10,
+      "hysteresis_margin": 0.0,
+      "handover_cooldown": 3,
+      "exploration_boost_threshold": 10,
+      "description": "LinUCB BSC Side parameters - zero hysteresis for responsiveness, cooldown=3 prevents ping-pong"
+    },
+    "linucb_customized": {
+      "alpha": 1.0,
+      "lambda_reg": 1.0,
+      "context_dim": 10,
+      "description": "Customized LinUCB with step-by-step implementation (no hysteresis, pure UCB decision)"
+    },
+    "qlearning_improved": {
+      "learning_rate": 0.1,
+      "discount_factor": 0.95,
+      "epsilon": 0.3,
+      "epsilon_decay": 0.995,
+      "epsilon_min": 0.01,
+      "q_value_margin": 0.1,
+      "handover_cooldown": 1,
+      "reward_weights": {
+        "w_throughput": 0.4,
+        "w_ber": 0.2,
+        "w_delay": 0.2,
+        "w_ho_cost": 0.2
+      },
+      "description": "Q-Learning Improved parameters"
+    },
+    "fuzzy": {
+      "hysteresis_threshold": 5.0,
+      "description": "Fuzzy Logic handover parameters"
+    },
+    "distance_based": {
+      "description": "Distance-based handover has no specific parameters (uses distance only)"
+    }
+  }
+}
+
+
+    "num_auvs": {
+      "full": 10,
+      "3auv": 3,
+      "1auv": 1
+    },
+    "selected_auvs": {
+      "1auv": 7,
+      "description": "For 1auv mode, specify which AUV number to use (1-10). For example, 3 means auv3. Default is 2 (auv2)."
+    },
+    "time_steps": {
+      "auto_detect": true,
+      "manual_override": null,
+      "description": "If auto_detect is true, time steps are automatically detected from Position_Enhanced.json. If false, use manual_override value."
+    }
+  },
+  "network": {
+    "rov_range_km": 0.03,
+    "auv_range_km": 0.02,
+    "usv_range_km": 0.05,
+    "description": "Network range parameters in kilometers"
+  },
+  "underwater_acoustic": {
+    "tx_power_dbm": 180.0,
+    "frequency_hz": 20000,
+    "bandwidth_hz": 2000,
+    "noise_floor_dbm": -90.0,
+    "temperature_celsius": 10,
+    "salinity_psu": 35,
+    "depth_meters": 100,
+    "description": "Underwater acoustic communication parameters"
+  },
+  "propagation": {
+    "model": "urick",
+    "description": "Propagation model for underwater acoustic communication"
+  },
+  "handover_methods": {
+    "linucb": {
+      "alpha": 1.0,
+      "context_dim": 10,
+      "hysteresis_margin": 0.3,
+      "handover_cooldown": 0,
+      "exploration_boost_threshold": 10,
+      "description": "LinUCB contextual bandit parameters"
+    },
+    "linucb_bsc_side": {
+      "alpha": 1.0,
+      "context_dim": 10,
+      "hysteresis_margin": 0.0,
+      "handover_cooldown": 3,
+      "exploration_boost_threshold": 10,
+      "description": "LinUCB BSC Side parameters - zero hysteresis for responsiveness, cooldown=3 prevents ping-pong"
+    },
+    "linucb_customized": {
+      "alpha": 1.0,
+      "lambda_reg": 1.0,
+      "context_dim": 10,
+      "description": "Customized LinUCB with step-by-step implementation (no hysteresis, pure UCB decision)"
+    },
+    "qlearning_improved": {
+      "learning_rate": 0.1,
+      "discount_factor": 0.95,
+      "epsilon": 0.3,
+      "epsilon_decay": 0.995,
+      "epsilon_min": 0.01,
+      "q_value_margin": 0.1,
+      "handover_cooldown": 1,
+      "reward_weights": {
+        "w_throughput": 0.4,
+        "w_ber": 0.2,
+        "w_delay": 0.2,
+        "w_ho_cost": 0.2
+      },
+      "description": "Q-Learning Improved parameters"
+    },
+    "fuzzy": {
+      "hysteresis_threshold": 5.0,
+      "description": "Fuzzy Logic handover parameters"
+    },
+    "distance_based": {
+      "description": "Distance-based handover has no specific parameters (uses distance only)"
+    }
+  }
+}

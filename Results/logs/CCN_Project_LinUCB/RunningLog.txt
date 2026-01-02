@@ -1,0 +1,2318 @@
+ubuntu@myVM:~/underwater$ sudo python3 Network_all.py --project CCN_Project_LinUCB --mode full
+🧹 Cleaning up network interfaces from previous runs...
+✓ Found project directory: /home/ubuntu/underwater/CCN_Project_LinUCB
+✓ Found Network file: /home/ubuntu/underwater/CCN_Project_LinUCB/Network.py
+
+============================================================
+Loading Network module from: /home/ubuntu/underwater/CCN_Project_LinUCB/Network.py
+Project: CCN_Project_LinUCB
+Mode: FULL
+============================================================
+
+Unable to init server: Could not connect: Connection refused
+Unable to init server: Could not connect: Connection refused
+
+(Network.py:160111): Gdk-CRITICAL **: 18:26:11.917: gdk_cursor_new_for_display: assertion 'GDK_IS_DISPLAY (display)' failed
+Loading mac80211_hwsim module...
+Unable to init server: Could not connect: Connection refused
+Unable to init server: Could not connect: Connection refused
+
+(mn:160299): Gdk-CRITICAL **: 18:26:12.626: gdk_cursor_new_for_display: assertion 'GDK_IS_DISPLAY (display)' failed
+*** Removing excess controllers/ofprotocols/ofdatapaths/pings/noxes
+killall controller ofprotocol ofdatapath ping nox_core lt-nox_core ovs-openflowd ovs-controller ovs-testcontroller udpbwtest mnexec ivs ryu-manager  2> /dev/null
+killall -9 controller ofprotocol ofdatapath ping nox_core lt-nox_core ovs-openflowd ovs-controller ovs-testcontroller udpbwtest mnexec ivs ryu-manager  2> /dev/null
+pkill -9 -f "sudo mnexec"
+*** Removing junk from /tmp
+rm -f /tmp/vconn* /tmp/vlogs* /tmp/*.out /tmp/*.log
+*** Removing old X11 tunnels
+*** Removing excess kernel datapaths
+ps ax | egrep -o 'dp[0-9]+' | sed 's/dp/nl:/'
+***  Removing OVS datapaths
+ovs-vsctl --timeout=1 list-br
+ovs-vsctl --timeout=1 list-br
+*** Removing all links of the pattern foo-ethX
+ip link show | egrep -o '([-_.[:alnum:]]+-eth[[:digit:]]+)'
+ip link show
+*** Killing stale mininet node processes
+pkill -9 -f mininet:
+*** Shutting down stale tunnels
+pkill -9 -f Tunnel=Ethernet
+pkill -9 -f .ssh/mn
+rm -f ~/.ssh/mn/*
+*** Cleanup complete.
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+✓ Loaded Position_Enhanced.json from: /home/ubuntu/underwater/Data/Position_Enhanced.json
+*** Configuring Wmediumd with interference
+*** Building network...
+*** Starting controllers...
+
+============================================================
+INITIALIZING LinUCB HANDOVER CONTROLLER
+With Ping-Pong Prevention:
+  - Hysteresis Margin: 2.0 (UCB difference required)
+  - Handover Cooldown: 2 time steps
+============================================================
+LinUCB model loaded from /home/ubuntu/underwater/Results/logs/CCN_Project_LinUCB/linucb_model.pkl
+✓ Loaded existing LinUCB model from /home/ubuntu/underwater/Results/logs/CCN_Project_LinUCB/linucb_model.pkl
+
+============================================================
+OPTIMAL INITIAL AP ASSIGNMENT (Distance-Based)
+============================================================
+  ✓ auv1: rov_ap1 (dist: 6.403124 km < 53.385391 km)
+  ✓ auv2: rov_ap1 (dist: 9.000000 km < 50.695167 km)
+  ✓ auv3: rov_ap1 (dist: 10.816654 km < 51.048996 km)
+  ✓ auv4: rov_ap1 (dist: 9.899495 km < 47.592016 km)
+  ✓ auv5: rov_ap1 (dist: 7.071068 km < 51.971146 km)
+  ✓ auv6: rov_ap2 (dist: 12.247449 km < 54.230987 km)
+  ✓ auv7: rov_ap2 (dist: 8.124038 km < 49.588305 km)
+  ✓ auv8: rov_ap2 (dist: 10.723805 km < 48.435524 km)
+  ✓ auv9: rov_ap2 (dist: 5.830952 km < 56.806690 km)
+  ✓ auv10: rov_ap2 (dist: 10.770330 km < 64.101482 km)
+============================================================
+
+
+============================================================
+APPLYING OPTIMAL INITIAL AP ASSIGNMENT
+============================================================
+  ✓ auv1: Already connected to optimal AP (rov_ap1)
+  ✓ auv2: Already connected to optimal AP (rov_ap1)
+  ✓ auv3: Already connected to optimal AP (rov_ap1)
+  ✓ auv4: Already connected to optimal AP (rov_ap1)
+  ✓ auv5: Already connected to optimal AP (rov_ap1)
+  🔄 auv6: Handovering from rov_ap1 to rov_ap2 (optimal assignment)
+    🔄 LinUCB HANDOVER: auv6 switching from rov_ap1 to rov_ap2
+    ✓ Handover complete: Connected to rov2
+  🔄 auv7: Handovering from rov_ap1 to rov_ap2 (optimal assignment)
+    🔄 LinUCB HANDOVER: auv7 switching from rov_ap1 to rov_ap2
+    ✓ Handover complete: Connected to rov2
+  🔄 auv8: Handovering from rov_ap1 to rov_ap2 (optimal assignment)
+    🔄 LinUCB HANDOVER: auv8 switching from rov_ap1 to rov_ap2
+    ✓ Handover complete: Connected to rov2
+  🔄 auv9: Handovering from rov_ap1 to rov_ap2 (optimal assignment)
+    🔄 LinUCB HANDOVER: auv9 switching from rov_ap1 to rov_ap2
+    ✓ Handover complete: Connected to rov2
+  🔄 auv10: Handovering from rov_ap1 to rov_ap2 (optimal assignment)
+    🔄 LinUCB HANDOVER: auv10 switching from rov_ap1 to rov_ap2
+    ✓ Handover complete: Connected to rov2
+  ✓ Applied 5 initial handover(s), verifying connections...
+  ✓ All AUVs verified to be on optimal APs
+============================================================
+
+
+============================================================
+FORCING OPTIMAL AP ASSIGNMENT AFTER MOBILITY START
+============================================================
+  🔄 auv1: Forcing connection to rov_ap1...
+  🔄 auv2: Forcing connection to rov_ap1...
+  🔄 auv3: Forcing connection to rov_ap1...
+  🔄 auv4: Forcing connection to rov_ap1...
+  🔄 auv5: Forcing connection to rov_ap1...
+  🔄 auv6: Forcing connection to rov_ap2...
+  🔄 auv7: Forcing connection to rov_ap2...
+  🔄 auv8: Forcing connection to rov_ap2...
+  🔄 auv9: Forcing connection to rov_ap2...
+  🔄 auv10: Forcing connection to rov_ap2...
+============================================================
+
+
+============================================================
+STARTING LinUCB BASED HANDOVER SIMULATION
+============================================================
+
+🔍 Final connection verification before simulation...
+  auv1: Optimal=rov_ap1, Actual=rov_ap1, ESSID='rov1'
+  auv2: Optimal=rov_ap1, Actual=rov_ap1, ESSID='rov1'
+  auv3: Optimal=rov_ap1, Actual=rov_ap1, ESSID='rov1'
+  auv4: Optimal=rov_ap1, Actual=rov_ap1, ESSID='rov1'
+  auv5: Optimal=rov_ap1, Actual=rov_ap1, ESSID='rov1'
+  auv6: Optimal=rov_ap2, Actual=rov_ap2, ESSID='rov2'
+  auv7: Optimal=rov_ap2, Actual=rov_ap2, ESSID='rov2'
+  auv8: Optimal=rov_ap2, Actual=rov_ap2, ESSID='rov2'
+  auv9: Optimal=rov_ap2, Actual=rov_ap2, ESSID='rov2'
+  auv10: Optimal=rov_ap2, Actual=rov_ap2, ESSID='rov2'
+  ✓ All AUVs already on optimal APs
+✓ Connection verification complete
+
+
+============================================================
+TIME STEP 1
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 10.630146 km
+    Distance to ROV_AP1: 10.630146 km
+    Distance to ROV_AP2: 48.579831 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-3.744)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.036 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.370
+      UCB (Handover): 2.626
+      UCB Difference: -3.744
+      Expected (Stay): 5.008
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 10.954451 km
+    Distance to ROV_AP1: 10.954451 km
+    Distance to ROV_AP2: 48.672374 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.369)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.039 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.994
+      UCB (Handover): 2.625
+      UCB Difference: -4.369
+      Expected (Stay): 6.188
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 10.816654 km
+    Distance to ROV_AP1: 10.816654 km
+    Distance to ROV_AP2: 49.457052 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.440)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.038 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.064
+      UCB (Handover): 2.624
+      UCB Difference: -4.440
+      Expected (Stay): 6.436
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 11.224972 km
+    Distance to ROV_AP1: 11.224972 km
+    Distance to ROV_AP2: 46.184413 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.467)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.038 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.096
+      UCB (Handover): 2.629
+      UCB Difference: -4.467
+      Expected (Stay): 6.564
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 7.071068 km
+    Distance to ROV_AP1: 7.071068 km
+    Distance to ROV_AP2: 50.368641 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.462)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.038 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.097
+      UCB (Handover): 2.635
+      UCB Difference: -4.462
+      Expected (Stay): 6.627
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 10.246951 km
+    Distance to ROV_AP1: 54.552727 km
+    Distance to ROV_AP2: 10.246951 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.424)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.038 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.040
+      UCB (Handover): 2.617
+      UCB Difference: -4.424
+      Expected (Stay): 6.614
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 12.041595 km
+    Distance to ROV_AP1: 45.387223 km
+    Distance to ROV_AP2: 12.041595 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.453)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.038 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.082
+      UCB (Handover): 2.628
+      UCB Difference: -4.453
+      Expected (Stay): 6.690
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 10.344080 km
+    Distance to ROV_AP1: 49.979996 km
+    Distance to ROV_AP2: 10.344080 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.432)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.042 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.057
+      UCB (Handover): 2.625
+      UCB Difference: -4.432
+      Expected (Stay): 6.693
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 7.071068 km
+    Distance to ROV_AP1: 56.222771 km
+    Distance to ROV_AP2: 7.071068 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.414)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.036 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.039
+      UCB (Handover): 2.625
+      UCB Difference: -4.414
+      Expected (Stay): 6.694
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 8.124038 km
+    Distance to ROV_AP1: 61.147363 km
+    Distance to ROV_AP2: 8.124038 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.387)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.038 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.001
+      UCB (Handover): 2.613
+      UCB Difference: -4.387
+      Expected (Stay): 6.670
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+============================================================
+TIME STEP 2
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 13.000000 km
+    Distance to ROV_AP1: 13.000000 km
+    Distance to ROV_AP2: 46.669048 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.424)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.047
+      UCB (Handover): 2.622
+      UCB Difference: -4.424
+      Expected (Stay): 6.738
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 12.727922 km
+    Distance to ROV_AP1: 12.727922 km
+    Distance to ROV_AP2: 46.572524 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.420)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.043
+      UCB (Handover): 2.623
+      UCB Difference: -4.420
+      Expected (Stay): 6.748
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 13.341664 km
+    Distance to ROV_AP1: 13.341664 km
+    Distance to ROV_AP2: 45.000000 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.418)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.043
+      UCB (Handover): 2.624
+      UCB Difference: -4.418
+      Expected (Stay): 6.760
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 12.569805 km
+    Distance to ROV_AP1: 12.569805 km
+    Distance to ROV_AP2: 44.777226 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.417)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.056 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.045
+      UCB (Handover): 2.628
+      UCB Difference: -4.417
+      Expected (Stay): 6.772
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 8.366600 km
+    Distance to ROV_AP1: 8.366600 km
+    Distance to ROV_AP2: 50.606324 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.404)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.043 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.034
+      UCB (Handover): 2.630
+      UCB Difference: -4.404
+      Expected (Stay): 6.771
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 8.366600 km
+    Distance to ROV_AP1: 54.963624 km
+    Distance to ROV_AP2: 8.366600 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.381)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.042 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.004
+      UCB (Handover): 2.623
+      UCB Difference: -4.381
+      Expected (Stay): 6.748
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 16.155494 km
+    Distance to ROV_AP1: 42.118879 km
+    Distance to ROV_AP2: 16.155494 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.401)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.022
+      UCB (Handover): 2.622
+      UCB Difference: -4.401
+      Expected (Stay): 6.774
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 9.486833 km
+    Distance to ROV_AP1: 52.163205 km
+    Distance to ROV_AP2: 9.486833 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.381)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.004
+      UCB (Handover): 2.624
+      UCB Difference: -4.381
+      Expected (Stay): 6.765
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.928203 km
+    Distance to ROV_AP1: 56.929781 km
+    Distance to ROV_AP2: 6.928203 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.369)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.993
+      UCB (Handover): 2.624
+      UCB Difference: -4.369
+      Expected (Stay): 6.758
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 7.348469 km
+    Distance to ROV_AP1: 59.033889 km
+    Distance to ROV_AP2: 7.348469 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.358)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.977
+      UCB (Handover): 2.619
+      UCB Difference: -4.358
+      Expected (Stay): 6.746
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+============================================================
+LinUCB HANDOVER CONTROLLER STATISTICS
+============================================================
+Total Decisions: 100
+Total Handovers: 0
+Handover Rate: 0.0%
+Average Reward: 5.365
+Cumulative Reward: 536.50
+Reward Std Dev: 0.732
+============================================================
+
+
+============================================================
+TIME STEP 3
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 15.066519 km
+    Distance to ROV_AP1: 15.066519 km
+    Distance to ROV_AP2: 42.825226 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.391)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.014
+      UCB (Handover): 2.623
+      UCB Difference: -4.391
+      Expected (Stay): 6.791
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 14.899664 km
+    Distance to ROV_AP1: 14.899664 km
+    Distance to ROV_AP2: 42.743421 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.389)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.041 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.013
+      UCB (Handover): 2.624
+      UCB Difference: -4.389
+      Expected (Stay): 6.795
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 16.822604 km
+    Distance to ROV_AP1: 16.822604 km
+    Distance to ROV_AP2: 41.593269 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.382)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.002
+      UCB (Handover): 2.620
+      UCB Difference: -4.382
+      Expected (Stay): 6.788
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 13.928388 km
+    Distance to ROV_AP1: 13.928388 km
+    Distance to ROV_AP2: 43.370497 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.383)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.010
+      UCB (Handover): 2.626
+      UCB Difference: -4.383
+      Expected (Stay): 6.802
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 7.874008 km
+    Distance to ROV_AP1: 7.874008 km
+    Distance to ROV_AP2: 50.487622 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.374)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.007
+      UCB (Handover): 2.632
+      UCB Difference: -4.374
+      Expected (Stay): 6.804
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 7.348469 km
+    Distance to ROV_AP1: 54.817880 km
+    Distance to ROV_AP2: 7.348469 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.356)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.047 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.982
+      UCB (Handover): 2.626
+      UCB Difference: -4.356
+      Expected (Stay): 6.782
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 19.287302 km
+    Distance to ROV_AP1: 38.535698 km
+    Distance to ROV_AP2: 19.287302 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.374)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.993
+      UCB (Handover): 2.619
+      UCB Difference: -4.374
+      Expected (Stay): 6.792
+      Expected (Handover): 0.000
+      Reward: 6.825
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 9.110434 km
+    Distance to ROV_AP1: 54.350713 km
+    Distance to ROV_AP2: 9.110434 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.347)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.968
+      UCB (Handover): 2.621
+      UCB Difference: -4.347
+      Expected (Stay): 6.775
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.557439 km
+    Distance to ROV_AP1: 58.292367 km
+    Distance to ROV_AP2: 6.557439 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.341)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.043 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.964
+      UCB (Handover): 2.623
+      UCB Difference: -4.341
+      Expected (Stay): 6.771
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 5.830952 km
+    Distance to ROV_AP1: 56.806690 km
+    Distance to ROV_AP2: 5.830952 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.347)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.976
+      UCB (Handover): 2.628
+      UCB Difference: -4.347
+      Expected (Stay): 6.788
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+============================================================
+TIME STEP 4
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 17.320508 km
+    Distance to ROV_AP1: 17.320508 km
+    Distance to ROV_AP2: 39.812058 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.372)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.995
+      UCB (Handover): 2.623
+      UCB Difference: -4.372
+      Expected (Stay): 6.808
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 17.233688 km
+    Distance to ROV_AP1: 17.233688 km
+    Distance to ROV_AP2: 39.749214 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.369)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.043 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.993
+      UCB (Handover): 2.623
+      UCB Difference: -4.369
+      Expected (Stay): 6.809
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 17.117243 km
+    Distance to ROV_AP1: 17.117243 km
+    Distance to ROV_AP2: 40.718546 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.363)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.048 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.984
+      UCB (Handover): 2.622
+      UCB Difference: -4.363
+      Expected (Stay): 6.805
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 15.297059 km
+    Distance to ROV_AP1: 15.297059 km
+    Distance to ROV_AP2: 41.964271 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.363)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.036 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.987
+      UCB (Handover): 2.625
+      UCB Difference: -4.363
+      Expected (Stay): 6.812
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 9.486833 km
+    Distance to ROV_AP1: 9.486833 km
+    Distance to ROV_AP2: 50.803543 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.346)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.047 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.972
+      UCB (Handover): 2.626
+      UCB Difference: -4.346
+      Expected (Stay): 6.801
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 5.196152 km
+    Distance to ROV_AP1: 53.907328 km
+    Distance to ROV_AP2: 5.196152 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.351)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.047 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.987
+      UCB (Handover): 2.636
+      UCB Difference: -4.351
+      Expected (Stay): 6.815
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 25.317978 km
+    Distance to ROV_AP1: 32.155870 km
+    Distance to ROV_AP2: 25.317978 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.366)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.984
+      UCB (Handover): 2.618
+      UCB Difference: -4.366
+      Expected (Stay): 6.799
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 9.380832 km
+    Distance to ROV_AP1: 57.280014 km
+    Distance to ROV_AP2: 9.380832 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.319)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.934
+      UCB (Handover): 2.615
+      UCB Difference: -4.319
+      Expected (Stay): 6.764
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 5.744563 km
+    Distance to ROV_AP1: 58.906706 km
+    Distance to ROV_AP2: 5.744563 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.326)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.952
+      UCB (Handover): 2.625
+      UCB Difference: -4.326
+      Expected (Stay): 6.783
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 5.385165 km
+    Distance to ROV_AP1: 55.353410 km
+    Distance to ROV_AP2: 5.385165 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.339)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.047 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.972
+      UCB (Handover): 2.632
+      UCB Difference: -4.339
+      Expected (Stay): 6.809
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+============================================================
+LinUCB HANDOVER CONTROLLER STATISTICS
+============================================================
+Total Decisions: 120
+Total Handovers: 0
+Handover Rate: 0.0%
+Average Reward: 5.609
+Cumulative Reward: 673.05
+Reward Std Dev: 0.862
+============================================================
+
+
+============================================================
+TIME STEP 5
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 19.824228 km
+    Distance to ROV_AP1: 19.824228 km
+    Distance to ROV_AP2: 37.920970 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.354)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.973
+      UCB (Handover): 2.619
+      UCB Difference: -4.354
+      Expected (Stay): 6.807
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 19.723083 km
+    Distance to ROV_AP1: 19.723083 km
+    Distance to ROV_AP2: 37.815341 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.353)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.042 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.974
+      UCB (Handover): 2.620
+      UCB Difference: -4.353
+      Expected (Stay): 6.810
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 16.186414 km
+    Distance to ROV_AP1: 16.186414 km
+    Distance to ROV_AP2: 42.249260 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.345)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.966
+      UCB (Handover): 2.621
+      UCB Difference: -4.345
+      Expected (Stay): 6.810
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 16.673332 km
+    Distance to ROV_AP1: 16.673332 km
+    Distance to ROV_AP2: 40.558600 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.349)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.972
+      UCB (Handover): 2.623
+      UCB Difference: -4.349
+      Expected (Stay): 6.816
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 10.295630 km
+    Distance to ROV_AP1: 10.295630 km
+    Distance to ROV_AP2: 50.960769 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.329)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.048 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.952
+      UCB (Handover): 2.623
+      UCB Difference: -4.329
+      Expected (Stay): 6.801
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.403124 km
+    Distance to ROV_AP1: 53.962950 km
+    Distance to ROV_AP2: 6.403124 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.333)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.964
+      UCB (Handover): 2.631
+      UCB Difference: -4.333
+      Expected (Stay): 6.813
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 34.102786 km ⚠️ (Closer AP: rov_ap1 at 22.759613 km)
+    Distance to ROV_AP1: 22.759613 km
+    Distance to ROV_AP2: 34.102786 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.372)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.057 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.992
+      UCB (Handover): 2.620
+      UCB Difference: -4.372
+      Expected (Stay): 6.797
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 10.246951 km
+    Distance to ROV_AP1: 59.481089 km
+    Distance to ROV_AP2: 10.246951 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.302)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.910
+      UCB (Handover): 2.608
+      UCB Difference: -4.302
+      Expected (Stay): 6.751
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.082763 km
+    Distance to ROV_AP1: 60.315835 km
+    Distance to ROV_AP2: 6.082763 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.312)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.934
+      UCB (Handover): 2.622
+      UCB Difference: -4.312
+      Expected (Stay): 6.779
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.480741 km
+    Distance to ROV_AP1: 52.488094 km
+    Distance to ROV_AP2: 6.480741 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.336)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.047 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.969
+      UCB (Handover): 2.633
+      UCB Difference: -4.336
+      Expected (Stay): 6.824
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+============================================================
+TIME STEP 6
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 30.545049 km ⚠️ (Closer AP: rov_ap2 at 26.419690 km)
+    Distance to ROV_AP1: 30.545049 km
+    Distance to ROV_AP2: 26.419690 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.362)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.981
+      UCB (Handover): 2.619
+      UCB Difference: -4.362
+      Expected (Stay): 6.804
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 30.495901 km ⚠️ (Closer AP: rov_ap2 at 26.248809 km)
+    Distance to ROV_AP1: 30.495901 km
+    Distance to ROV_AP2: 26.248809 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.361)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.980
+      UCB (Handover): 2.619
+      UCB Difference: -4.361
+      Expected (Stay): 6.806
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 18.788294 km
+    Distance to ROV_AP1: 18.788294 km
+    Distance to ROV_AP2: 41.448764 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.328)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.047 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.943
+      UCB (Handover): 2.615
+      UCB Difference: -4.328
+      Expected (Stay): 6.801
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 18.248288 km
+    Distance to ROV_AP1: 18.248288 km
+    Distance to ROV_AP2: 39.268308 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.339)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.961
+      UCB (Handover): 2.622
+      UCB Difference: -4.339
+      Expected (Stay): 6.819
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 10.488088 km
+    Distance to ROV_AP1: 10.488088 km
+    Distance to ROV_AP2: 50.960769 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.320)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.942
+      UCB (Handover): 2.622
+      UCB Difference: -4.320
+      Expected (Stay): 6.805
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 3.741657 km
+    Distance to ROV_AP1: 54.488531 km
+    Distance to ROV_AP2: 3.741657 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.336)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.976
+      UCB (Handover): 2.640
+      UCB Difference: -4.336
+      Expected (Stay): 6.834
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 42.614552 km ⚠️ (Closer AP: rov_ap1 at 14.456832 km)
+    Distance to ROV_AP1: 14.456832 km
+    Distance to ROV_AP2: 42.614552 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.376)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 7.002
+      UCB (Handover): 2.626
+      UCB Difference: -4.376
+      Expected (Stay): 6.790
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 11.180340 km
+    Distance to ROV_AP1: 61.644140 km
+    Distance to ROV_AP2: 11.180340 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.291)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.893
+      UCB (Handover): 2.602
+      UCB Difference: -4.291
+      Expected (Stay): 6.736
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.082763 km
+    Distance to ROV_AP1: 60.991803 km
+    Distance to ROV_AP2: 6.082763 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.304)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.925
+      UCB (Handover): 2.621
+      UCB Difference: -4.304
+      Expected (Stay): 6.780
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 7.348469 km
+    Distance to ROV_AP1: 50.289164 km
+    Distance to ROV_AP2: 7.348469 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.335)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.969
+      UCB (Handover): 2.635
+      UCB Difference: -4.335
+      Expected (Stay): 6.836
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+============================================================
+LinUCB HANDOVER CONTROLLER STATISTICS
+============================================================
+Total Decisions: 140
+Total Handovers: 0
+Handover Rate: 0.0%
+Average Reward: 5.783
+Cumulative Reward: 809.61
+Reward Std Dev: 0.905
+============================================================
+
+
+============================================================
+TIME STEP 7
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 32.294582 km ⚠️ (Closer AP: rov_ap2 at 24.652383 km)
+    Distance to ROV_AP1: 32.294582 km
+    Distance to ROV_AP2: 24.652383 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.356)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.975
+      UCB (Handover): 2.619
+      UCB Difference: -4.356
+      Expected (Stay): 6.807
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 32.260967 km ⚠️ (Closer AP: rov_ap2 at 24.482034 km)
+    Distance to ROV_AP1: 32.260967 km
+    Distance to ROV_AP2: 24.482034 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.355)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.975
+      UCB (Handover): 2.620
+      UCB Difference: -4.355
+      Expected (Stay): 6.809
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 18.596774 km
+    Distance to ROV_AP1: 18.596774 km
+    Distance to ROV_AP2: 41.555264 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.320)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.053 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.936
+      UCB (Handover): 2.615
+      UCB Difference: -4.320
+      Expected (Stay): 6.807
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 18.385320 km
+    Distance to ROV_AP1: 18.385320 km
+    Distance to ROV_AP2: 39.128251 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.331)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.055 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.953
+      UCB (Handover): 2.621
+      UCB Difference: -4.331
+      Expected (Stay): 6.823
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 10.698598 km
+    Distance to ROV_AP1: 10.698598 km
+    Distance to ROV_AP2: 50.770661 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.313)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.935
+      UCB (Handover): 2.622
+      UCB Difference: -4.313
+      Expected (Stay): 6.809
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 3.992493 km
+    Distance to ROV_AP1: 54.427383 km
+    Distance to ROV_AP2: 3.992493 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.330)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.969
+      UCB (Handover): 2.639
+      UCB Difference: -4.330
+      Expected (Stay): 6.836
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 42.966615 km ⚠️ (Closer AP: rov_ap1 at 14.111343 km)
+    Distance to ROV_AP1: 14.111343 km
+    Distance to ROV_AP2: 42.966615 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.368)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.041 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.995
+      UCB (Handover): 2.626
+      UCB Difference: -4.368
+      Expected (Stay): 6.795
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 11.234767 km
+    Distance to ROV_AP1: 61.783655 km
+    Distance to ROV_AP2: 11.234767 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.286)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.888
+      UCB (Handover): 2.602
+      UCB Difference: -4.286
+      Expected (Stay): 6.739
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.107373 km
+    Distance to ROV_AP1: 61.192320 km
+    Distance to ROV_AP2: 6.107373 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.299)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.920
+      UCB (Handover): 2.620
+      UCB Difference: -4.299
+      Expected (Stay): 6.782
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 7.594735 km
+    Distance to ROV_AP1: 50.006800 km
+    Distance to ROV_AP2: 7.594735 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.329)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.963
+      UCB (Handover): 2.634
+      UCB Difference: -4.329
+      Expected (Stay): 6.838
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+============================================================
+TIME STEP 8
+============================================================
+
+  Processing auv1...
+    ========================================================
+    AUV: auv1
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 34.046439 km ⚠️ (Closer AP: rov_ap2 at 22.885803 km)
+    Distance to ROV_AP1: 34.046439 km
+    Distance to ROV_AP2: 22.885803 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.351)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.045 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.971
+      UCB (Handover): 2.620
+      UCB Difference: -4.351
+      Expected (Stay): 6.809
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv2...
+    ========================================================
+    AUV: auv2
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 34.027636 km ⚠️ (Closer AP: rov_ap2 at 22.717394 km)
+    Distance to ROV_AP1: 34.027636 km
+    Distance to ROV_AP2: 22.717394 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.351)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.971
+      UCB (Handover): 2.621
+      UCB Difference: -4.351
+      Expected (Stay): 6.811
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv3...
+    ========================================================
+    AUV: auv3
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 18.405434 km
+    Distance to ROV_AP1: 18.405434 km
+    Distance to ROV_AP2: 41.662453 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.315)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.042 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.930
+      UCB (Handover): 2.616
+      UCB Difference: -4.315
+      Expected (Stay): 6.811
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv4...
+    ========================================================
+    AUV: auv4
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 18.522419 km
+    Distance to ROV_AP1: 18.522419 km
+    Distance to ROV_AP2: 38.988203 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.325)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.043 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.946
+      UCB (Handover): 2.621
+      UCB Difference: -4.325
+      Expected (Stay): 6.826
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+  Processing auv5...
+    ========================================================
+    AUV: auv5
+    ========================================================
+    Current AP: rov_ap1
+    Decision: rov_ap1
+    Distance to Current AP (rov_ap1): 10.910545 km
+    Distance to ROV_AP1: 10.910545 km
+    Distance to ROV_AP2: 50.581024 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.308)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.930
+      UCB (Handover): 2.622
+      UCB Difference: -4.308
+      Expected (Stay): 6.812
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv6...
+    ========================================================
+    AUV: auv6
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 4.261455 km
+    Distance to ROV_AP1: 54.368741 km
+    Distance to ROV_AP2: 4.261455 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.324)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.962
+      UCB (Handover): 2.638
+      UCB Difference: -4.324
+      Expected (Stay): 6.836
+      Expected (Handover): 0.000
+      Reward: 6.827
+    ========================================================
+
+
+  Processing auv7...
+    ========================================================
+    AUV: auv7
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 43.318818 km ⚠️ (Closer AP: rov_ap1 at 13.766626 km)
+    Distance to ROV_AP1: 13.766626 km
+    Distance to ROV_AP2: 43.318818 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.361)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.060 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.988
+      UCB (Handover): 2.627
+      UCB Difference: -4.361
+      Expected (Stay): 6.798
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv8...
+    ========================================================
+    AUV: auv8
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 11.290704 km
+    Distance to ROV_AP1: 61.923178 km
+    Distance to ROV_AP2: 11.290704 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.283)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.044 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.884
+      UCB (Handover): 2.601
+      UCB Difference: -4.283
+      Expected (Stay): 6.741
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv9...
+    ========================================================
+    AUV: auv9
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 6.148170 km
+    Distance to ROV_AP1: 61.393811 km
+    Distance to ROV_AP2: 6.148170 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.295)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.043 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.916
+      UCB (Handover): 2.620
+      UCB Difference: -4.295
+      Expected (Stay): 6.784
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+  Processing auv10...
+    ========================================================
+    AUV: auv10
+    ========================================================
+    Current AP: rov_ap2
+    Decision: rov_ap2
+    Distance to Current AP (rov_ap2): 7.843469 km
+    Distance to ROV_AP1: 49.724441 km
+    Distance to ROV_AP2: 7.843469 km
+    Status: ✅ STAY (LinUCB: UCB_diff=-4.325)
+    Signal Level: -36 dBm
+    Throughput: 0.00 Mbps
+    Latency: 0.046 ms
+    ────────────────────────────────────────────────────────
+    Method-Specific Info:
+      Algorithm: LinUCB
+      Action: Stay
+      UCB (Stay): 6.958
+      UCB (Handover): 2.634
+      UCB Difference: -4.325
+      Expected (Stay): 6.841
+      Expected (Handover): 0.000
+      Reward: 6.828
+    ========================================================
+
+
+============================================================
+LinUCB HANDOVER CONTROLLER STATISTICS
+============================================================
+Total Decisions: 160
+Total Handovers: 0
+Handover Rate: 0.0%
+Average Reward: 5.914
+Cumulative Reward: 946.16
+Reward Std Dev: 0.914
+============================================================
+
+LinUCB model saved to /home/ubuntu/underwater/Results/logs/CCN_Project_LinUCB/linucb_model.pkl
+
+============================================================
+SIMULATION COMPLETE - FINAL STATISTICS
+============================================================
+
+============================================================
+LinUCB HANDOVER CONTROLLER STATISTICS
+============================================================
+Total Decisions: 160
+Total Handovers: 0
+Handover Rate: 0.0%
+Average Reward: 5.914
+Cumulative Reward: 946.16
+Reward Std Dev: 0.914
+============================================================
+
+
+✓ Metrics saved to /home/ubuntu/underwater/Results/logs/CCN_Project_LinUCB/Metrics_LinUCB.json
+✓ LinUCB model saved to /home/ubuntu/underwater/Results/logs/CCN_Project_LinUCB/linucb_model.pkl
+✓ Network topology plots saved to /home/mohammad/shared-folder/Visualization/LinUCB/network_3d_linucb_t*.png

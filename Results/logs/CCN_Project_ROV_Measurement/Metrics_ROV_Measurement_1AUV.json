@@ -1,0 +1,1087 @@
+{
+    "auv7": {
+        "0": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.02,
+            "Jitter_AUV": 0.033,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 0,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 0,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 0,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "1": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.017,
+            "Jitter_AUV": 0.0185,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 1,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 1,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 1,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "2": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.021,
+            "Jitter_AUV": 0.012499999999999999,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 2,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 2,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 2,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "3": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.016,
+            "Jitter_AUV": 0.014499999999999999,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 3,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 3,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 3,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "4": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.016,
+            "Jitter_AUV": 0.019000000000000003,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 4,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 4,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 4,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "5": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.016,
+            "Jitter_AUV": 0.013999999999999999,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 5,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 5,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 5,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "6": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.014,
+            "Jitter_AUV": 0.02,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 6,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 6,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 6,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "7": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.017,
+            "Jitter_AUV": 0.019,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 7,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 7,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 7,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "8": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.015,
+            "Jitter_AUV": 0.0155,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 8,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 8,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 8,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "9": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.016,
+            "Jitter_AUV": 0.012,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 9,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 9,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 9,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "10": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.015,
+            "Jitter_AUV": 0.0155,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 10,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 10,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 10,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "11": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.016,
+            "Jitter_AUV": 0.034,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 11,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 11,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 11,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "12": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.014,
+            "Jitter_AUV": 0.05750000000000001,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 12,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 12,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 12,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "13": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.015,
+            "Jitter_AUV": 0.0465,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 13,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 13,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 13,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "14": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.03,
+            "Jitter_AUV": 0.006000000000000002,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 14,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 14,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 14,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "15": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.017,
+            "Jitter_AUV": 0.014500000000000002,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 15,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 15,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 15,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "16": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.016,
+            "Jitter_AUV": 0.0345,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 16,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 16,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 16,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "17": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.016,
+            "Jitter_AUV": 0.0125,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 17,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 17,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 17,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        },
+        "18": {
+            "Signal_Level_AUV": [],
+            "Latency_RTT_AUV": 0.014,
+            "Jitter_AUV": 0.015,
+            "Throughput_Theoretical": 0.14349294296976417,
+            "Signal_Level_ROV": "N/A",
+            "Throughput_Actual_ROV": 0.0,
+            "Packet_Loss_ROV": 100.0,
+            "BER_ROV": 1.0,
+            "Latency_OneWay_ROV": 0.0,
+            "alternative_rov_metrics": {
+                "rov_ap2": {
+                    "time": 18,
+                    "rov_name": "rov_ap2",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap3": {
+                    "time": 18,
+                    "rov_name": "rov_ap3",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                },
+                "rov_ap4": {
+                    "time": 18,
+                    "rov_name": "rov_ap4",
+                    "auv_name": "auv7",
+                    "distance_km": 0.0,
+                    "Throughput_ROV": 0.0,
+                    "Packet_Loss_ROV": 100.0,
+                    "BER_ROV": 1.0,
+                    "Latency_OneWay_ROV": 0.0
+                }
+            },
+            "distance_to_rov_ap1": 0.0,
+            "distance_to_rov_ap2": 0.0,
+            "distance_to_rov_ap3": 0.0,
+            "distance_to_rov_ap4": 0.0,
+            "distance_to_current_ap": 0.0,
+            "closest_rov": "rov_ap1",
+            "closest_rov_distance": 0.0,
+            "rov_positions": {
+                "rov_ap1": "0,0,0",
+                "rov_ap2": "0,0,0",
+                "rov_ap3": "0,0,0",
+                "rov_ap4": "0,0,0"
+            },
+            "auv_position": "0,0,0"
+        }
+    }
+}
